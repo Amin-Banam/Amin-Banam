@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://amin-banam.github.io/MohammadAminBanam/](https://amin-banam.github.io/MohammadAminBanam/)
 
-- 💬 Ask me about **react, javascript, CSS3, HTML5**
+- 💬 Ask me about **Next, react, javascript, CSS3, HTML5**
 
 - 📫 How to reach me **mohamadbanam@gmail.com**
 
