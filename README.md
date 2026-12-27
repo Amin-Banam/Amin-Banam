@@ -15,7 +15,7 @@
 ### Connect with me
 
 - 📧 Email: mohamadbanam@gmail.com
-- 📱 Phone: [My Phone Number](tel:+989120281674)
+- 📱 Phone: +989120281674
 - 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
 - 📷 Instagram: [amin.banam.web](https://instagram.com/amin.banam.web)
 
