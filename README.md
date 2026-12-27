@@ -14,7 +14,10 @@
 
 ### Connect with me
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/amin.banam.web)
+- 📧 Email: mohamadbanam@gmail.com
+- 📱 Phone: [Your Phone Number](tel:+989120281674)
+- 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- 📷 Instagram: [amin.banam.web](https://instagram.com/amin.banam.web)
 
 ### Languages and Tools
 
