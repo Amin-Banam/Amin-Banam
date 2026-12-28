@@ -1,13 +1,7 @@
 
-![GitHub Banner](./banner.svg)
-
----
-
-### ◈ ABOUT ME
+<img src="./banner.svg" width="100%" alt="Mohammad Amin Banam - Front-End Developer" />
 
 I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
-
-<br/>
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://amin-banam.github.io/MohammadAminBanam/)
 - 💻 Working with **React.js, Next.js, JavaScript, and TypeScript**
@@ -22,39 +16,31 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 - 🌱 Continuously learning and improving my development skills
 - 📫 How to reach me: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
 
----
+<img src="./about-divider.svg" width="100%" alt="Connect with me" />
 
-### ◈ CONNECT WITH ME
+### Connect with me
 
 - 📧 Email: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
 - 📱 Phone: +989120281674
 - 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
 - 📷 Instagram: [amin.banam.web](https://instagram.com/amin.banam.web)
 
----
+<img src="./skills-divider.svg" width="100%" alt="Languages and Tools" />
 
-### ◈ LANGUAGES AND TOOLS
-
-**Technologies I work with**
+### Languages and Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,git,github" />
 </p>
 
----
+<img src="./stats-divider.svg" width="100%" alt="GitHub Stats" />
 
-### ◈ GITHUB STATS
+### GitHub Stats
 
 ![GitHub Stats](./github-stats.svg)
 
-<br/>
-
 ![Top Languages](./top-languages.svg)
-
-<br/>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=Amin-Banam&theme=tokyonight" />
 </p>
-
----
