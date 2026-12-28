@@ -6,34 +6,20 @@
 > I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
 
 
-
-
-<p>👨‍💻 All of my projects are available at <a href="https://amin-banam.github.io/MohammadAminBanam/">My Portfolio</a></p>
-
-<p>💻 Working with <strong>React.js, Next.js, JavaScript, and TypeScript</strong></p>
-
-<p>🎨 Building responsive interfaces using <strong>Tailwind CSS, Sass, and Material UI</strong></p>
-
-<p>🧩 State Management with <strong>Zustand</strong></p>
-
-<p>🔌 Integrating <strong>REST APIs and MockAPI</strong></p>
-
-<p>🌍 Developing bilingual applications using <strong>next-intl (Persian / English)</strong></p>
-
-<p>⚡ Working with <strong>SSR, CSR, and Dynamic Routing</strong></p>
-
-<p>✨ Creating animations and data visualizations using <strong>Framer Motion and Chart.js</strong></p>
-
-<p>📱 Building <strong>Responsive Web Applications and PWAs</strong></p>
-
-<p>🌙 Implementing <strong>Dark Mode</strong></p>
-
-<p>🌱 Continuously learning and improving my development skills</p>
-
-<p>📫 How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></p>
-
-
-
+<div>
+  <p>👨‍💻 All of my projects are available at <a href="https://amin-banam.github.io/MohammadAminBanam/">My Portfolio</a></p>
+  <p>💻 Working with <strong>React.js, Next.js, JavaScript, and TypeScript</strong></p>
+  <p>🎨 Building responsive interfaces using <strong>Tailwind CSS, Sass, and Material UI</strong></p>
+  <p>🧩 State Management with <strong>Zustand</strong></p>
+  <p>🔌 Integrating <strong>REST APIs and MockAPI</strong></p>
+  <p>🌍 Developing bilingual applications using <strong>next-intl (Persian / English)</strong></p>
+  <p>⚡ Working with <strong>SSR, CSR, and Dynamic Routing</strong></p>
+  <p>✨ Creating animations and data visualizations using <strong>Framer Motion and Chart.js</strong></p>
+  <p>📱 Building <strong>Responsive Web Applications and PWAs</strong></p>
+  <p>🌙 Implementing <strong>Dark Mode</strong></p>
+  <p>🌱 Continuously learning and improving my development skills</p>
+  <p>📫 How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></p>
+</div>
 
 
 <img src="./about-divider.svg" width="100%" alt="Connect with me" />
