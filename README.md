@@ -1,5 +1,6 @@
 
 <img src="./banner.svg" width="100%" alt="Mohammad Amin Banam - Front-End Developer" />
+
 <img src="./about-me-divider.svg" width="100%" alt="About Me" />
 
 > I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
@@ -55,6 +56,7 @@
     <td>How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></td>
   </tr>
 </table>
+
 
 
 <img src="./about-divider.svg" width="100%" alt="Connect with me" />
