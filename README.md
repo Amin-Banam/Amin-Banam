@@ -13,7 +13,8 @@ I’m a Front-End Developer passionate about building modern, responsive, and us
 - 🔌 Working with **REST APIs**
 - 🌱 Continuously learning and improving my development skills
 - 📫 How to reach me: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
-
+- 🧩 State Management: **Zustand**
+  
 ### Connect with me
 
 - 📧 Email: mohamadbanam@gmail.com
