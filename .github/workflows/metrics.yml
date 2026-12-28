@@ -22,6 +22,21 @@ jobs:
           base: header, activity, community, repositories, metadata
           output_action: commit
 
+          extras_css: |
+            body {
+              background-color: #030712 !important;
+              color: #DDFBFF !important;
+            }
+
+            h1, h2, h3, h4 {
+              color: #7DF9FF !important;
+              text-shadow: 0 0 8px #00A9FF;
+            }
+
+            a {
+              color: #00E5FF !important;
+            }
+
       - name: Generate Top Languages
         uses: lowlighter/metrics@latest
         with:
@@ -32,3 +47,18 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_details: percentage
           output_action: commit
+
+          extras_css: |
+            body {
+              background-color: #030712 !important;
+              color: #DDFBFF !important;
+            }
+
+            h1, h2, h3, h4 {
+              color: #7DF9FF !important;
+              text-shadow: 0 0 8px #00A9FF;
+            }
+
+            a {
+              color: #00E5FF !important;
+            }
