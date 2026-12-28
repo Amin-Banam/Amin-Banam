@@ -1,0 +1,49 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030712"/>
+      <stop offset="0.5" stop-color="#071827"/>
+      <stop offset="1" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00A9FF"/>
+      <stop offset="0.5" stop-color="#7DF9FF"/>
+      <stop offset="1" stop-color="#00A9FF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="100" fill="url(#bg)"/>
+
+  <path d="M0 50 H1200" stroke="#0B3550" stroke-width="1"/>
+
+  <path d="M0 50 H310 L330 30 H410"
+        fill="none" stroke="url(#neon)" stroke-width="2"
+        filter="url(#glow)"/>
+
+  <path d="M1200 50 H890 L870 70 H790"
+        fill="none" stroke="url(#neon)" stroke-width="2"
+        filter="url(#glow)"/>
+
+  <path d="M0 58 H250 M950 42 H1200"
+        stroke="#00A9FF" stroke-width="1" opacity="0.35"/>
+
+  <circle cx="330" cy="30" r="4" fill="#7DF9FF" filter="url(#glow)"/>
+  <circle cx="870" cy="70" r="4" fill="#7DF9FF" filter="url(#glow)"/>
+
+  <text x="600" y="58"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="27"
+        font-weight="bold"
+        letter-spacing="5"
+        fill="#7DF9FF"
+        filter="url(#glow)">CONNECT WITH ME</text>
+</svg>
