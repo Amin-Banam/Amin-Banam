@@ -19,10 +19,24 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 
 <img src="./about-divider.svg" width="100%" alt="Connect with me" />
 
-- 📧 Email: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
-- 📱 Phone: +989120281674
-- 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- 📷 Instagram: [amin.banam.web](https://instagram.com/amin.banam.web)
+
+<p>
+  <a href="mailto:mohamadbanam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=7DF9FF" />
+  </a>
+  <img src="https://img.shields.io/badge/Phone-030712?style=for-the-badge&logo=phone&logoColor=7DF9FF" />
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-030712?style=for-the-badge&logo=linkedin&logoColor=7DF9FF" />
+  </a>
+  <a href="https://instagram.com/amin.banam.web">
+    <img src="https://img.shields.io/badge/Instagram-030712?style=for-the-badge&logo=instagram&logoColor=7DF9FF" />
+  </a>
+</p>
+
+<p>
+  <strong>Phone:</strong> +989120281674
+</p>
+
 
 <img src="./skills-divider.svg" width="100%" alt="Languages and Tools" />
 
