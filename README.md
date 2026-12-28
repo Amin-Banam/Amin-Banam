@@ -24,7 +24,10 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
   <a href="mailto:mohamadbanam@gmail.com">
     <img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=7DF9FF" />
   </a>
-  <img src="https://img.shields.io/badge/Phone-030712?style=for-the-badge&logo=phone&logoColor=7DF9FF" />
+  <p>
+  <img src="https://img.shields.io/badge/Phone-030712?style=flat-square&logo=whatsapp&logoColor=7DF9FF" />
+  <strong> +989120281674</strong>
+</p>
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-030712?style=for-the-badge&logo=linkedin&logoColor=7DF9FF" />
   </a>
@@ -33,9 +36,6 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
   </a>
 </p>
 
-<p>
-  <strong>Phone:</strong> +989120281674
-</p>
 
 
 <img src="./skills-divider.svg" width="100%" alt="Languages and Tools" />
