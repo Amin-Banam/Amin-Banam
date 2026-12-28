@@ -26,7 +26,7 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 <img src="./skills-divider.svg" width="100%" alt="Languages and Tools" />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,git,github&theme=dark" />
 </p>
 
 <img src="./stats-divider.svg" width="100%" alt="GitHub Stats" />
