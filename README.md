@@ -27,16 +27,9 @@
 
 ### GitHub Stats
 
+![GitHub Stats](./github-stats.svg)
 
-### GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Amin-Banam&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amin-Banam&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+![Top Languages](./top-languages.svg)
 
 
 <p>
