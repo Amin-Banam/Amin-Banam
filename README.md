@@ -18,8 +18,6 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 
 <img src="./about-divider.svg" width="100%" alt="Connect with me" />
 
-### Connect with me
-
 - 📧 Email: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
 - 📱 Phone: +989120281674
 - 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
@@ -27,15 +25,11 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 
 <img src="./skills-divider.svg" width="100%" alt="Languages and Tools" />
 
-### Languages and Tools
-
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,git,github" />
 </p>
 
 <img src="./stats-divider.svg" width="100%" alt="GitHub Stats" />
-
-### GitHub Stats
 
 ![GitHub Stats](./github-stats.svg)
 
