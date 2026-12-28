@@ -1,3 +1,4 @@
+![GitHub Banner](./banner.svg)
 # Hi 👋, I'm Mohammad Amin Banam
 
 ### Front-End Developer | React.js & Next.js
