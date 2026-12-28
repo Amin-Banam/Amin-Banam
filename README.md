@@ -2,7 +2,7 @@
 <img src="./banner.svg" width="100%" alt="Mohammad Amin Banam - Front-End Developer" />
 <img src="./about-me-divider.svg" width="100%" alt="About Me" />
 
-I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
+> I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
 
 - 👨‍💻 All of my projects are available at [My Portfolio](https://amin-banam.github.io/MohammadAminBanam/)
 - 💻 Working with **React.js, Next.js, JavaScript, and TypeScript**
