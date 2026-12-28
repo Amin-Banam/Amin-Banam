@@ -28,7 +28,7 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 
 ### Languages and Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,redux,git,github](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,redux,git,github)" /> \</p>
+<p><img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,redux,git,github](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,sass,tailwind,materialui,redux,git,github)" /></p>
 
 ### GitHub Stats
 
@@ -36,6 +36,6 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 
 
 
-\<p>
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Amin-Banam&theme=tokyonight](https://streak-stats.demolab.com?user=Amin-Banam\&theme=tokyonight)" />
-\</p>
+<p>
+&#x20;<img src="[https://streak-stats.demolab.com?user=Amin-Banam&theme=tokyonight](https://streak-stats.demolab.com?user=Amin-Banam\&theme=tokyonight)" />
+</p>
