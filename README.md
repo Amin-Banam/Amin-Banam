@@ -7,56 +7,31 @@
 
 
 
-<table>
-  <tr>
-    <td>👨‍💻</td>
-    <td>All of my projects are available at <a href="https://amin-banam.github.io/MohammadAminBanam/">My Portfolio</a></td>
-  </tr>
-  <tr>
-    <td>💻</td>
-    <td>Working with <strong>React.js, Next.js, JavaScript, and TypeScript</strong></td>
-  </tr>
-  <tr>
-    <td>🎨</td>
-    <td>Building responsive interfaces using <strong>Tailwind CSS, Sass, and Material UI</strong></td>
-  </tr>
-  <tr>
-    <td>🧩</td>
-    <td>State Management with <strong>Zustand</strong></td>
-  </tr>
-  <tr>
-    <td>🔌</td>
-    <td>Integrating <strong>REST APIs and MockAPI</strong></td>
-  </tr>
-  <tr>
-    <td>🌍</td>
-    <td>Developing bilingual applications using <strong>next-intl (Persian / English)</strong></td>
-  </tr>
-  <tr>
-    <td>⚡</td>
-    <td>Working with <strong>SSR, CSR, and Dynamic Routing</strong></td>
-  </tr>
-  <tr>
-    <td>✨</td>
-    <td>Creating animations and data visualizations using <strong>Framer Motion and Chart.js</strong></td>
-  </tr>
-  <tr>
-    <td>📱</td>
-    <td>Building <strong>Responsive Web Applications and PWAs</strong></td>
-  </tr>
-  <tr>
-    <td>🌙</td>
-    <td>Implementing <strong>Dark Mode</strong></td>
-  </tr>
-  <tr>
-    <td>🌱</td>
-    <td>Continuously learning and improving my development skills</td>
-  </tr>
-  <tr>
-    <td>📫</td>
-    <td>How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></td>
-  </tr>
-</table>
+
+<p>👨‍💻 All of my projects are available at <a href="https://amin-banam.github.io/MohammadAminBanam/">My Portfolio</a></p>
+
+<p>💻 Working with <strong>React.js, Next.js, JavaScript, and TypeScript</strong></p>
+
+<p>🎨 Building responsive interfaces using <strong>Tailwind CSS, Sass, and Material UI</strong></p>
+
+<p>🧩 State Management with <strong>Zustand</strong></p>
+
+<p>🔌 Integrating <strong>REST APIs and MockAPI</strong></p>
+
+<p>🌍 Developing bilingual applications using <strong>next-intl (Persian / English)</strong></p>
+
+<p>⚡ Working with <strong>SSR, CSR, and Dynamic Routing</strong></p>
+
+<p>✨ Creating animations and data visualizations using <strong>Framer Motion and Chart.js</strong></p>
+
+<p>📱 Building <strong>Responsive Web Applications and PWAs</strong></p>
+
+<p>🌙 Implementing <strong>Dark Mode</strong></p>
+
+<p>🌱 Continuously learning and improving my development skills</p>
+
+<p>📫 How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></p>
+
 
 
 
