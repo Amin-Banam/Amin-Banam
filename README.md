@@ -11,9 +11,9 @@ I’m a Front-End Developer passionate about building modern, responsive, and us
 - 💻 Working with **React.js, Next.js, JavaScript, and TypeScript**
 - 🎨 Building responsive interfaces using **Tailwind CSS and Material UI**
 - 🔌 Working with **REST APIs**
+- 🧩 State Management: **Zustand**
 - 🌱 Continuously learning and improving my development skills
 - 📫 How to reach me: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
-- 🧩 State Management: **Zustand**
   
 ### Connect with me
 
