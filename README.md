@@ -2,7 +2,7 @@
 # Hi 👋, I'm Mohammad Amin Banam
 
 ### Front-End Developer | React.js & Next.js
-#I’m a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy learning new technologies and turning ideas into practical web experiences.
+I’m a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy learning new technologies and turning ideas into practical web experiences.
 
 
 ![Profile views](https://komarev.com/ghpvc/?username=Amin-Banam&color=blue)
