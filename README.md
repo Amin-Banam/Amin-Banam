@@ -4,18 +4,58 @@
 
 > I'm a Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React.js and Next.js. I enjoy creating interactive interfaces, integrating APIs, and turning ideas into practical web experiences.
 
-- 👨‍💻 All of my projects are available at [My Portfolio](https://amin-banam.github.io/MohammadAminBanam/)
-- 💻 Working with **React.js, Next.js, JavaScript, and TypeScript**
-- 🎨 Building responsive interfaces using **Tailwind CSS, Sass, and Material UI**
-- 🧩 State Management with **Zustand**
-- 🔌 Integrating **REST APIs and MockAPI**
-- 🌍 Developing bilingual applications using **next-intl (Persian / English)**
-- ⚡ Working with **SSR, CSR, and Dynamic Routing**
-- ✨ Creating animations and data visualizations using **Framer Motion and Chart.js**
-- 📱 Building **Responsive Web Applications and PWAs**
-- 🌙 Implementing **Dark Mode**
-- 🌱 Continuously learning and improving my development skills
-- 📫 How to reach me: [mohamadbanam@gmail.com](mailto:mohamadbanam@gmail.com)
+
+<table>
+  <tr>
+    <td>👨‍💻</td>
+    <td>All of my projects are available at <a href="https://amin-banam.github.io/MohammadAminBanam/">My Portfolio</a></td>
+  </tr>
+  <tr>
+    <td>💻</td>
+    <td>Working with <strong>React.js, Next.js, JavaScript, and TypeScript</strong></td>
+  </tr>
+  <tr>
+    <td>🎨</td>
+    <td>Building responsive interfaces using <strong>Tailwind CSS, Sass, and Material UI</strong></td>
+  </tr>
+  <tr>
+    <td>🧩</td>
+    <td>State Management with <strong>Zustand</strong></td>
+  </tr>
+  <tr>
+    <td>🔌</td>
+    <td>Integrating <strong>REST APIs and MockAPI</strong></td>
+  </tr>
+  <tr>
+    <td>🌍</td>
+    <td>Developing bilingual applications using <strong>next-intl (Persian / English)</strong></td>
+  </tr>
+  <tr>
+    <td>⚡</td>
+    <td>Working with <strong>SSR, CSR, and Dynamic Routing</strong></td>
+  </tr>
+  <tr>
+    <td>✨</td>
+    <td>Creating animations and data visualizations using <strong>Framer Motion and Chart.js</strong></td>
+  </tr>
+  <tr>
+    <td>📱</td>
+    <td>Building <strong>Responsive Web Applications and PWAs</strong></td>
+  </tr>
+  <tr>
+    <td>🌙</td>
+    <td>Implementing <strong>Dark Mode</strong></td>
+  </tr>
+  <tr>
+    <td>🌱</td>
+    <td>Continuously learning and improving my development skills</td>
+  </tr>
+  <tr>
+    <td>📫</td>
+    <td>How to reach me: <a href="mailto:mohamadbanam@gmail.com">mohamadbanam@gmail.com</a></td>
+  </tr>
+</table>
+
 
 <img src="./about-divider.svg" width="100%" alt="Connect with me" />
 
