@@ -37,5 +37,5 @@ I'm a Front-End Developer passionate about building modern, responsive, and user
 ![Top Languages](./top-languages.svg)
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=Amin-Banam&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=Amin-Banam&theme=transparent&background=030712&border=00E5FF&stroke=00A9FF&ring=7DF9FF&fire=00E5FF&currStreakLabel=7DF9FF&sideLabels=7DF9FF&dates=70BFD0&currStreakNum=DDFBFF&sideNums=DDFBFF" />
 </p>
