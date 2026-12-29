@@ -21,6 +21,25 @@ a {
   color: #DDFBFF !important;
 }
 
+
+body, .markdown-body {
+  background-color: #030712 !important;
+  color: #DDFBFF !important;
+}
+
+h1, h2, h3, h4 {
+  color: #7DF9FF !important;
+  text-shadow: 0 0 8px #00A9FF;
+}
+
+a {
+  color: #00E5FF !important;
+}
+
+.field, .field.language, footer {
+  color: #DDFBFF !important;
+}
+
 </style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
