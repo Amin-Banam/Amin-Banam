@@ -36,13 +36,22 @@ jobs:
           plugin_languages_details: percentage
           output_action: none
 
+
       - name: Apply Cyberpunk Neon styling
         run: |
           python - <<'PY'
           from pathlib import Path
 
           css = """
-          body, .markdown-body {
+          :root {
+            --color-calendar-graph-day-bg: #0B1B2B !important;
+            --color-calendar-graph-day-L1-bg: #164E63 !important;
+            --color-calendar-graph-day-L2-bg: #0E7490 !important;
+            --color-calendar-graph-day-L3-bg: #0891B2 !important;
+            --color-calendar-graph-day-L4-bg: #67E8F9 !important;
+          }
+
+          body, .markdown-body, .items-wrapper {
             background-color: #030712 !important;
             color: #DDFBFF !important;
           }
@@ -52,21 +61,21 @@ jobs:
             text-shadow: 0 0 8px #00A9FF;
           }
 
-          a {
-            color: #00E5FF !important;
-          }
+          a { color: #00E5FF !important; }
 
-          .field, .field.language, footer {
+          .field, .field.language, .field.language small, footer {
             color: #DDFBFF !important;
           }
+
+          svg.bar rect:nth-of-type(2) { fill: #00A9FF !important; }
+          svg.bar rect:nth-of-type(3) { fill: #22D3EE !important; }
+          svg.bar rect:nth-of-type(4) { fill: #67E8F9 !important; }
+          svg.bar rect:nth-of-type(5) { fill: #0E7490 !important; }
+          svg.bar rect:nth-of-type(6) { fill: #A5F3FC !important; }
           """
 
           for filename in ("github-stats.svg", "top-languages.svg"):
               path = Path(filename)
-
-              if not path.exists():
-                  raise SystemExit(f"Missing file: {filename}")
-
               svg = path.read_text(encoding="utf-8")
 
               if "</style>" not in svg:
@@ -74,9 +83,9 @@ jobs:
 
               svg = svg.replace("</style>", css + "\n</style>", 1)
               path.write_text(svg, encoding="utf-8")
-
               print(f"Styled: {filename}")
           PY
+
 
       - name: Commit generated files
         run: |
