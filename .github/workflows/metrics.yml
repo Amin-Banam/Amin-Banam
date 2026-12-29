@@ -40,7 +40,6 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import re
 
           css = """
           :root {
@@ -68,6 +67,27 @@ jobs:
           .field, .field.language, .field.language small, footer {
             color: #DDFBFF !important;
           }
+
+          /* Match chart colors with language legend */
+          svg.bar > rect:nth-of-type(2) {
+            fill: #FF6B35 !important;
+          }
+
+          svg.bar > rect:nth-of-type(3) {
+            fill: #318CE7 !important;
+          }
+
+          svg.bar > rect:nth-of-type(4) {
+            fill: #B56BFF !important;
+          }
+
+          svg.bar > rect:nth-of-type(5) {
+            fill: #FF4FA3 !important;
+          }
+
+          svg.bar > rect:nth-of-type(6) {
+            fill: #FFD43B !important;
+          }
           """
 
           for filename in ("github-stats.svg", "top-languages.svg"):
@@ -82,7 +102,6 @@ jobs:
                   raise SystemExit(f"No style block in {filename}")
 
               svg = svg.replace("</style>", css + "\n</style>", 1)
-
 
               path.write_text(svg, encoding="utf-8")
               print(f"Styled: {filename}")
