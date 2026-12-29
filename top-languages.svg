@@ -118,6 +118,33 @@ svg.bar rect:nth-of-type(7) {
   fill: #A5F3FC !important;
 }
 
+
+:root {
+  --color-calendar-graph-day-bg: #0B1B2B !important;
+  --color-calendar-graph-day-L1-bg: #164E63 !important;
+  --color-calendar-graph-day-L2-bg: #0E7490 !important;
+  --color-calendar-graph-day-L3-bg: #0891B2 !important;
+  --color-calendar-graph-day-L4-bg: #67E8F9 !important;
+}
+
+body, .markdown-body, .items-wrapper {
+  background-color: #030712 !important;
+  color: #DDFBFF !important;
+}
+
+h1, h2, h3, h4 {
+  color: #7DF9FF !important;
+  text-shadow: 0 0 8px #00A9FF;
+}
+
+a {
+  color: #00E5FF !important;
+}
+
+.field, .field.language, .field.language small, footer {
+  color: #DDFBFF !important;
+}
+
 </style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
@@ -137,18 +164,18 @@ svg.bar rect:nth-of-type(7) {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="327.54218878057935" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="327.54218878057935" y="0" width="60.31323128942552" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="387.85542007000487" y="0" width="52.95836182586793" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="440.8137818958728" y="0" width="18.99960094197977" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="459.8133828378526" y="0" width="0.18661716214745486" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="327.54218878057935" height="8" fill="#FF6B35"/>
+                    <rect mask="url(#languages-bar)" x="327.54218878057935" y="0" width="60.31323128942552" height="8" fill="#318CE7"/>
+                    <rect mask="url(#languages-bar)" x="387.85542007000487" y="0" width="52.95836182586793" height="8" fill="#B56BFF"/>
+                    <rect mask="url(#languages-bar)" x="440.8137818958728" y="0" width="18.99960094197977" height="8" fill="#FF4FA3"/>
+                    <rect mask="url(#languages-bar)" x="459.8133828378526" y="0" width="0.18661716214745486" height="8" fill="#FFD43B"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#FF6B35" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 HTML
                             </div>
@@ -159,7 +186,7 @@ svg.bar rect:nth-of-type(7) {
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#B56BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 CSS
                             </div>
@@ -170,7 +197,7 @@ svg.bar rect:nth-of-type(7) {
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#FFD43B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 JavaScript
                             </div>
@@ -183,7 +210,7 @@ svg.bar rect:nth-of-type(7) {
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#318CE7" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 TypeScript
                             </div>
@@ -194,7 +221,7 @@ svg.bar rect:nth-of-type(7) {
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#c6538c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#FF4FA3" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 SCSS
                             </div>
