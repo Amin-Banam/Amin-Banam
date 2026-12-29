@@ -70,14 +70,6 @@ jobs:
           }
           """
 
-          language_colors = {
-              "#e34c26": "#FF6B35",
-              "#3178c6": "#318CE7",
-              "#663399": "#B56BFF",
-              "#c6538c": "#FF4FA3",
-              "#f1e05a": "#FFD43B",
-          }
-
           for filename in ("github-stats.svg", "top-languages.svg"):
               path = Path(filename)
 
@@ -91,12 +83,6 @@ jobs:
 
               svg = svg.replace("</style>", css + "\n</style>", 1)
 
-              if filename == "top-languages.svg":
-                  for old_color, new_color in language_colors.items():
-                      svg = svg.replace(
-                          f'fill="{old_color}"',
-                          f'fill="{new_color}"'
-                      )
 
               path.write_text(svg, encoding="utf-8")
               print(f"Styled: {filename}")
