@@ -28,7 +28,7 @@
 
 <p>
   <a href="mailto:mohamadbanam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=7DF9FF" />
+    <img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=7DF9FF" alt='mohamadbanam@gmail.com' />
   </a>
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-030712?style=for-the-badge&logo=linkedin&logoColor=7DF9FF" />
