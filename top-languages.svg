@@ -364,6 +364,54 @@ svg.bar > rect:nth-of-type(6) {
   fill: #FFD43B !important;
 }
 
+
+:root {
+  --color-calendar-graph-day-bg: #0B1B2B !important;
+  --color-calendar-graph-day-L1-bg: #164E63 !important;
+  --color-calendar-graph-day-L2-bg: #0E7490 !important;
+  --color-calendar-graph-day-L3-bg: #0891B2 !important;
+  --color-calendar-graph-day-L4-bg: #67E8F9 !important;
+}
+
+body, .markdown-body, .items-wrapper {
+  background-color: #030712 !important;
+  color: #DDFBFF !important;
+}
+
+h1, h2, h3, h4 {
+  color: #7DF9FF !important;
+  text-shadow: 0 0 8px #00A9FF;
+}
+
+a {
+  color: #00E5FF !important;
+}
+
+.field, .field.language, .field.language small, footer {
+  color: #DDFBFF !important;
+}
+
+/* Match chart colors with language legend */
+svg.bar > rect:nth-of-type(2) {
+  fill: #FF6B35 !important;
+}
+
+svg.bar > rect:nth-of-type(3) {
+  fill: #318CE7 !important;
+}
+
+svg.bar > rect:nth-of-type(4) {
+  fill: #B56BFF !important;
+}
+
+svg.bar > rect:nth-of-type(5) {
+  fill: #FF4FA3 !important;
+}
+
+svg.bar > rect:nth-of-type(6) {
+  fill: #FFD43B !important;
+}
+
 </style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
